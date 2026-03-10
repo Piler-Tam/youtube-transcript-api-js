@@ -1,0 +1,58 @@
+{
+  "name": "youtube-transcript-api",
+  "version": "2.0.0",
+  "description": "A JavaScript API for retrieving YouTube transcripts and subtitles without a headless browser.",
+  "packageManager": "npm@11.6.3",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./formatters": "./src/formatters.js",
+    "./proxies": "./src/proxies.js"
+  },
+  "bin": {
+    "youtube-transcript-api": "./bin/youtube-transcript-api.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "pack:check": "npm pack --dry-run",
+    "prepublishOnly": "npm test && npm run pack:check",
+    "release:patch": "npm version patch",
+    "release:minor": "npm version minor",
+    "release:major": "npm version major"
+  },
+  "keywords": [
+    "cli",
+    "subtitle",
+    "subtitles",
+    "transcript",
+    "transcripts",
+    "youtube",
+    "youtube-api",
+    "youtube-subtitles",
+    "youtube-transcripts"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jdepoix/youtube-transcript-api"
+  },
+  "bugs": {
+    "url": "https://github.com/jdepoix/youtube-transcript-api/issues"
+  },
+  "homepage": "https://github.com/jdepoix/youtube-transcript-api",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "dependencies": {
+    "undici": "^7.16.0"
+  }
+}
