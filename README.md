@@ -9,7 +9,7 @@
 ## Install
 
 ```bash
-npm install youtube-transcript-api
+npm install youtube-subtitle
 ```
 
 ## API
